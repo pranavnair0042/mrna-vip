@@ -1,0 +1,14 @@
+Logistic Regression — held-out test set (n=100)
+
+               precision    recall  f1-score   support
+
+ Low risk (0)       0.71      0.76      0.74        51
+High risk (1)       0.73      0.67      0.70        49
+
+     accuracy                           0.72       100
+    macro avg       0.72      0.72      0.72       100
+ weighted avg       0.72      0.72      0.72       100
+
+Confusion matrix [[TN, FP], [FN, TP]]:
+[[39 12]
+ [16 33]]

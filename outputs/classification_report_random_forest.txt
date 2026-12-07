@@ -1,0 +1,14 @@
+Random Forest — held-out test set (n=100)
+
+               precision    recall  f1-score   support
+
+ Low risk (0)       0.69      0.69      0.69        51
+High risk (1)       0.67      0.67      0.67        49
+
+     accuracy                           0.68       100
+    macro avg       0.68      0.68      0.68       100
+ weighted avg       0.68      0.68      0.68       100
+
+Confusion matrix [[TN, FP], [FN, TP]]:
+[[35 16]
+ [16 33]]
