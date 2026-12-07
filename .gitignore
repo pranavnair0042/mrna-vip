@@ -1,0 +1,8 @@
+.env
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/chroma_store/
+outputs/latency_log.csv
+outputs/reports/

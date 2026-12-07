@@ -1,0 +1,21 @@
+# Tested with Python 3.13 and the versions noted on the right.
+pandas>=2.0            # 3.0.5
+numpy>=1.24            # 2.5.3
+scikit-learn>=1.3      # 1.9.1
+matplotlib>=3.7        # 3.11.2
+plotly>=5.18           # 7.2.0
+streamlit>=1.50        # 1.68.0
+chromadb>=0.5          # 1.5.9
+pydantic>=2.5          # 2.14.4
+joblib>=1.3            # 1.6.0
+pillow>=10.0
+python-dotenv>=1.0
+pytest>=7.0
+
+# RAG embeddings (PRD default all-MiniLM-L6-v2). If not installed, the app falls back
+# to an offline TF-IDF/LSA embedder automatically.
+sentence-transformers>=2.2
+
+# LLM report backends (optional — the offline rules engine needs neither)
+anthropic>=0.40
+openai>=1.0
